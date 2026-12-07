@@ -23,7 +23,15 @@ Lowering `trigger_ratio` looks like it should save prefill time. Measured on thi
 
 ## Install
 
-`plugin_manager` → `install_bundle` with the absolute path of this directory, or Plugins → Add plugin in the GUI. The patch inserts one row and touches nothing else. `skillDir` defaults to `C:/Users/Administrator/.workbuddy/skills/llama-local-autopilot` and can be overridden in the bundle config.
+From GitHub:
+
+```
+git clone https://github.com/hutiy001/dsh-llama-watchdog.git
+```
+
+Then `plugin_manager` → `install_bundle` with the absolute path of the cloned directory, or Plugins → Add plugin in the GUI. The patch inserts one row and touches nothing else. `skillDir` defaults to `C:/Users/Administrator/.workbuddy/skills/llama-local-autopilot` and can be overridden in the bundle config.
+
+Verify offline before installing: `node selftest.mjs` (22 checks, no DSH needed).
 
 ## Requirements
 
