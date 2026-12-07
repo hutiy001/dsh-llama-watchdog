@@ -1,0 +1,6 @@
+# Registers the llama.cpp watchdog supervisor only; no other row is touched.
+- insert:
+    - id: dsh-llama-watchdog
+      name: dsh-llama-watchdog
+      config:
+        skillDir: 'C:/Users/Administrator/.workbuddy/skills/llama-local-autopilot'

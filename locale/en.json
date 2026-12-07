@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Llama Watchdog",
+    "description": "Supervise the llama.cpp local-model watchdog from DSH: read live heartbeat state, send start/stop/ping intent, tune the proxy's context-compaction policy, and fold this session's history through the host compaction engine.",
+    "detail": "docs/DETAIL.md"
+  }
+}
